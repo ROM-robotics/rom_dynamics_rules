@@ -5,3 +5,6 @@
     - project build or AppImage build ရာတွင် download လုပ်ရမည်ဖြစ်သော artifacts များရှိပါက repo_root/.rom_docker/dl ထဲမှာ download လုပ်ထားပါ။
     - docker run ဖြင့် project build binary or AppImage ထုတ်ဖို့အတွက် repo_root/.rom_docker/dl ကို volume mount ပြီးသုံးပါ။
     - project build binary or AppImage ကို သက်ဆိုင်ရာ build_directory သို့မဟုတ် repo_root/build တွင် ထုတ်ပါ။
+
+
+- docker image များတွင် user id 1000 ဖြင့် mr_robot တည်ဆောက်ရမည်ဖြစ်ပြီး Desktop/Git ကိုလည်း တည်ဆောက်ရမည်။
