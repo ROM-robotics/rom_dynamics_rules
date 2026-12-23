@@ -26,3 +26,6 @@
     - repo_root/ios_build 
     တွင်ရှိရမည်။
     
+- window, ios build များမှ လွဲ၍ ကျန်သော ubuntu build ,andriod build များသည် container ကို အသုံးပြုရမည်။
+- window , ios build များအတွက် သက်ဆိုင်ရာ operating system များပေါ်တွင် build မည်။
+
