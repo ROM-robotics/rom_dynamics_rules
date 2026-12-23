@@ -4,8 +4,8 @@
 version: 1
 
 app:
-  name: rom_dynamics_multi_robots_gui
-  cmake_target: rom_dynamics_multi_robots_gui
+  name: example_app
+  cmake_target: example_app
   cmake_project_version: "0.1"
   desktop_entry_version: "1.0"
 
@@ -18,12 +18,11 @@ build:
   compilers:
     linux_docker: "Ubuntu build-essential default (unpinned)"
     local_build_cache: "clang-14 / clang++-14"
-    windows_ci: "MSVC 2019 / Visual Studio 16 2019"
+    windows: "MSVC 2019 / Visual Studio 16 2019"
 
 qt:
   version: "6.8.3"
   lts_line: "6.8"
-  ci_workflows_version: "6.8.2"
   aqtinstall: "3.3.0"
   archive_note: "aqtinstall.log references qt6_682 from a failed attempt; not an active dependency pin"
   modules:
@@ -70,13 +69,11 @@ libraries:
     linux_build_packages:
       - libsecret-1-dev
       - extra-cmake-modules
-    ci_linux_package: qtkeychain-qt6-dev (unpinned)
     android_bundled: false
     fallback: "QSettings plain-text fallback when Qt6Keychain is unavailable"
 
   whisper_cpp:
     version: "v1.7.6"
-    ci_version: "unpinned (default branch clone)"
     binary: whisper-cli
     model: ggml-base.en.bin
     model_name: base.en
@@ -193,7 +190,6 @@ android:
   base_os: ubuntu-22.04
   jdk: "17"
   jdk_package: openjdk-17-jdk-headless
-  ci_java_distribution: temurin-17
   gradle_plugin: "8.8.0"
   androidx_core: "1.16.0"
   sdk:
@@ -255,7 +251,7 @@ packaging:
     linuxdeployqt: continuous
     appimagetool: "extracted from linuxdeployqt (unpinned)"
     appimage_type2_runtime: "continuous (type2-runtime-x86_64)"
-    appimage_runtime_artifact: docker/.dl/type2-runtime-x86_64
+    appimage_runtime_artifact: .docker/.dl/type2-runtime-x86_64
     host_requirement: libfuse2 (unpinned)
   windows:
     deploy_tool: windeployqt
@@ -269,37 +265,6 @@ packaging:
     tools:
       - Xcode (unpinned)
       - macOS runner (unpinned)
-
-ci:
-  runners:
-    linux: ubuntu-22.04
-    android: ubuntu-22.04
-    windows: windows-latest
-  qt_version: "6.8.2"
-  actions:
-    actions/checkout: v4
-    jurplel/install-qt-action: v3
-    jakejarvis/setup-nsis: v1
-    actions/setup-java: v4
-    android-actions/setup-android: v3
-    actions/upload-artifact: v4
-    softprops/action-gh-release: v1
-  workflows:
-    linux: .github/workflows/linux_release.yml
-    windows: .github/workflows/window_release.yml
-    android: .github/workflows/android_release.yml
-  qt_modules:
-    linux:
-      - qtcharts
-      - qtwebsockets
-      - qtmultimedia
-      - qtspeech
-    windows:
-      - qtcharts
-      - qtwebsockets
-    android:
-      - qtcharts
-      - qtwebsockets
 
 distro_packages:
   ubuntu22:
@@ -425,18 +390,12 @@ known_discrepancies:
     canonical: "6.8.3"
     values:
       docker_and_readme: "6.8.3"
-      github_workflows: "6.8.2"
       aqtinstall_log_failed_attempt: "6.8.2"
-  - item: CI Qt modules
-    detail: "Linux workflow installs qtcharts qtwebsockets qtmultimedia qtspeech; Windows and Android workflows install only qtcharts qtwebsockets while CMake requires Multimedia and TextToSpeech"
-  - item: whisper.cpp CI version
-    detail: "Docker pins v1.7.6; Linux workflow clones the default branch without a pin"
-  - item: QtKeychain CI version
-    detail: "Docker builds v0.14.0 from source; Linux workflow uses unpinned apt qtkeychain-qt6-dev"
   - item: Gemini model
     detail: "mainwindow.cpp uses gemini-2.5-flash; docs and test_gemini_api.py use gemini-2.0-flash"
   - item: Android minimum platform
     detail: "SDK compile platform is android-34; CMake/docs use ANDROID_PLATFORM=android-24; build.gradle gets minSdkVersion from Qt variables"
   - item: legacy audio/wifi code
     detail: "mpv and wifi_manager are referenced by src/ssl_server.* but ssl_server.cpp is not in the CMake target; FFmpeg remains only in legacy docs"
+
 ```
