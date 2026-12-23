@@ -1,6 +1,6 @@
 ## $\color{red}{\text{color profile 2}}$
 
-UI app တည်ဆောက်ရာတွင် [color profile 2](../images/color_profile_2.png) ကို အခြေခံ၍ အောက်ပါ color hex code များကို သုံးပါ။ ပုံမှ ထုတ်ယူထားသော အနီးစပ်ဆုံးအရောင်များဖြစ်ပြီး gradient နှင့် စာသားအနားများတွင် အရောင်အနည်းငယ် ကွာနိုင်ပါသည်။
+UI app တည်ဆောက်ရာတွင် [color profile 2](../../images/color_profile_2.png) ကို အခြေခံ၍ အောက်ပါ color hex code များကို သုံးပါ။ ပုံမှ ထုတ်ယူထားသော အနီးစပ်ဆုံးအရောင်များဖြစ်ပြီး gradient နှင့် စာသားအနားများတွင် အရောင်အနည်းငယ် ကွာနိုင်ပါသည်။
 
 ### $\color{cyan}{\text{အဓိကအရောင်များ}}$
 
@@ -34,7 +34,7 @@ UI app တည်ဆောက်ရာတွင် [color profile 2](../images/co
 
 ## $\color{red}{\text{color profile 3}}$
 
-UI app တည်ဆောက်ရာတွင် [color profile 3](../images/color_profile_3.png) ကို အခြေခံ၍ အောက်ပါ color hex code များကို သုံးပါ။ ပုံမှ ထုတ်ယူထားသော အနီးစပ်ဆုံးအရောင်များဖြစ်ပြီး သစ်ရွက်နောက်ခံနှင့် အလင်းဖောက်မြင်ရသော panel များတွင် အရောင်အနည်းငယ် ကွာနိုင်ပါသည်။
+UI app တည်ဆောက်ရာတွင် [color profile 3](../../images/color_profile_3.png) ကို အခြေခံ၍ အောက်ပါ color hex code များကို သုံးပါ။ ပုံမှ ထုတ်ယူထားသော အနီးစပ်ဆုံးအရောင်များဖြစ်ပြီး သစ်ရွက်နောက်ခံနှင့် အလင်းဖောက်မြင်ရသော panel များတွင် အရောင်အနည်းငယ် ကွာနိုင်ပါသည်။
 
 ### $\color{cyan}{\text{အဓိကအရောင်များ}}$
 
@@ -68,3 +68,37 @@ UI app တည်ဆောက်ရာတွင် [color profile 3](../images/co
 | `button_disabled` | `#3A403C` | အသုံးမပြုနိုင်သော button နောက်ခံ |
 | `button_disabled_foreground` | `#929A94` | အသုံးမပြုနိုင်သော button စာသား |
 
+# $\color{red}{\text{color profile 4}}$
+
+UI app တည်ဆောက်ရာတွင် [color profile 4](../../images/color_profile_4.png) ကို အခြေခံ၍ အောက်ပါ color hex code များကို သုံးပါ။ ပုံမှ ထုတ်ယူထားသော အနီးစပ်ဆုံးအရောင်များဖြစ်ပြီး gradient နှင့် အလင်းရောင်ကျဆင်းမှုရှိသော နေရာများတွင် အရောင်အနည်းငယ် ကွာနိုင်ပါသည်။
+
+### $\color{cyan}{\text{အဓိကအရောင်များ}}$
+
+| Color token | Hex code | အသုံးပြုရန် |
+| --- | --- | --- |
+| `background` | `#413D3A` | App နောက်ခံ အဓိက အညိုမည်းရောင် |
+| `background_deep` | `#2C2724` | နောက်ခံ အမှောင်ဆုံးနေရာများ |
+| `surface` | `#4B4744` | Card နှင့် panel နောက်ခံ |
+| `surface_alt` | `#EAE9E5` | အလင်းရောင် card နှင့် input နောက်ခံ |
+| `foreground` | `#FFFFFF` | ခေါင်းစဉ်နှင့် အဓိကစာသား |
+| `foreground_muted` | `#A39F9B` | ရှင်းလင်းချက်နှင့် အရန်စာသား |
+| `foreground_on_light` | `#2C2724` | အလင်း card ပေါ်ရှိ စာသား |
+| `accent_orange` | `#EF7C4B` | Toggle၊ chart နှင့် လှုပ်ရှားမှုပြသည့် အလှဆင်အရောင် |
+| `button_primary` | `#EF7C4B` | အဓိက button နောက်ခံ |
+| `button_primary_foreground` | `#FFFFFF` | အဓိက button စာသားနှင့် icon |
+| `input_background` | `#EAE9E5` | Search နှင့် input နောက်ခံ |
+| `input_foreground` | `#2C2724` | Input အတွင်း ရိုက်ထည့်သည့်စာသား |
+
+### $\color{cyan}{\text{အကြံပြု button အခြေအနေအရောင်များ}}$
+
+အောက်ပါအရောင်များသည် ပုံတွင် မဖော်ပြထားသည့် button အခြေအနေများအတွက် လိုက်ဖက်အောင် ရွေးချယ်ထားသော တန်ဖိုးများဖြစ်ပါသည်။
+
+| Color token | Hex code | အသုံးပြုရန် |
+| --- | --- | --- |
+| `button_primary_hover` | `#E26A38` | Pointer တင်ထားစဉ် |
+| `button_primary_pressed` | `#C9592B` | နှိပ်ထားစဉ် |
+| `button_secondary` | `#4B4744` | အရန် button နောက်ခံ |
+| `button_secondary_foreground` | `#FFFFFF` | အရန် button စာသား |
+| `button_secondary_hover` | `#5A5551` | အရန် button ပေါ် pointer တင်ထားစဉ် |
+| `button_disabled` | `#57534F` | အသုံးမပြုနိုင်သော button နောက်ခံ |
+| `button_disabled_foreground` | `#8F8B87` | အသုံးမပြုနိုင်သော button စာသား |
