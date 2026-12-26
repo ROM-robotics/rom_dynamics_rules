@@ -6,8 +6,11 @@
     - 02_how_to_build_app.md ရေးရာတွင် ```docker run ...``` ဖြင့် app build ဖို့ လုပ်ပါ။
     - roject build binary သို့မဟုတ် AppImage ကို ```mkdir repo_root/build``` ဖြင့် mount ပြီးသုံးပါ။
     - project build or AppImage build ရာတွင် download လုပ်ရမည်ဖြစ်သော artifacts များရှိပါက repo_root/.docker/dl ထဲမှာ download လုပ်ထားပါ။
+    - tag အလိုက် download လုပ်ရမည့် version များမတူပါက tag အလိုက် directory ခွဲထားပါ။
     - docker run ဖြင့် project build binary or AppImage ထုတ်ဖို့အတွက် repo_root/.docker/dl ကို volume mount ပြီးသုံးပါ။
     - project build binary or AppImage ကို သက်ဆိုင်ရာ build_directory သို့မဟုတ် repo_root/build တွင် ထုတ်ပါ။
+    - docker build တိုင်း ထပ်တလဲလဲ download မလုပ်ရစေရန် လိုအပ်သည်များ ဥပမာ python modules များ၊ cuda wheel ဖိုင်များကို prepare_torch_cache.sh, prep_all_cache.sh တို့ဖြစ့် ကြိုတင် download ရယူထားပါ။
+    - markdown မှာလည်း docker build မလုပ်မီ လိုအပ်သည့် download scripts များ run ရန် ထည့်သွင်းတင်ပြပါ။
 
 
 - docker image များတွင် user id 1000 ဖြင့် mr_robot တည်ဆောက်ရမည်ဖြစ်ပြီး Desktop/Git ကိုလည်း တည်ဆောက်ရမည်။
