@@ -1,6 +1,6 @@
 - သက်ဆိုင်ရာ project အတွက် repo_root/.docker directory ထဲမှာ Dockerfile နှင့် docker image တည်ဆောက်ပုံ ( repo_root/.docker/01_how_to_build_docker_image.md )ကို ရေးထားပါ။
 
-- develop လုပ်ရန်အတွက်  repo_root/.docker/02_how_to_develop.md )ကို ရေးထားပါ။ အဲ့မှာ docker run ဖြင့် image ကို run ပြီး repo_root ကို mount ပါ။ software အတွက် လိုအပ်ရင် အခြား x11 forward, port, gpu, devices များကိုလည်း mount ပါ။  
+- develop လုပ်ရန်အတွက်  repo_root/.docker/02_how_to_develop.md ကို ရေးထားပါ။ အဲ့မှာ docker run ဖြင့် image ကို run ပြီး repo_root ကို mount ပါ။ software အတွက် လိုအပ်ရင် အခြား x11 forward, port, gpu, devices များကိုလည်း mount ပါ။  
 
 - project build ရန် သို့မဟုတ် AppImage build ရန်အတွက် repo_root/.docker/03_how_to_build_app.md ဖြင့် instruction များရေးထားပါ။
     - 02_how_to_build_app.md ရေးရာတွင် ```docker run ...``` ဖြင့် app build ဖို့ လုပ်ပါ။
